@@ -49,7 +49,3 @@ Fact: FactRenewal (one row per policy). Dimensions: DimRM, DimProduct, DimStatus
 - 1,871 open policies need follow-up (overdue or at risk).
 - Regional renewal rates range from 18.7% (West) to 20.6% (North).
 - Renewal rate differs little between contacted (19.7%) and not contacted (18.9%) clients.
-
-## Limitations and Pending Work
-- Azure services were not used.
-- Power BI dashboard: in progress.
