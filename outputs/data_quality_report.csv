@@ -1,0 +1,24 @@
+table,issue,rows,action
+Hierarchy,Exact duplicate rows,3,Removed
+Policy,Exact duplicate rows,29,Removed
+Request log,Exact duplicate rows,49,Removed
+Tracker,Exact duplicate rows,37,Removed
+Hierarchy,Malformed RM ID,4,Removed extra RM
+Hierarchy,Blank or badly cased region/branch,13,"Filled from tracker, title case"
+Policy,Non-standard STATUS1,48,Standardised
+Policy,Unexpected LOAD_DATE,15,Set to usual load date
+Policy,Negative premium,19,Absolute value
+Policy,Missing RENEWAL_DATE,80,Filled from tracker
+Policy,Missing premium,150,Filled from tracker
+Request log,Blank or unknown status,30,Set to UNKNOWN
+Request log,Updated before requested,30,Flag only
+Tracker,Non-standard currency,30,Standardised
+Tracker,Negative new premium,25,Absolute value
+Tracker,Invalid or inconsistent PR_RATIO,15,Recalculated
+Tracker,Invalid email (_AT_),50,Replaced with @
+Tracker,Invalid phone number,40,Blanked
+Tracker,Missing CLIENT_NAME,100,Set to Unknown
+Tracker,Missing EDIT_APPROVAL,60,Set to Unknown
+Master,RM differs between log and tracker,7899,Flag only; tracker used
+Master,Region differs between log and tracker,6376,Flag only; tracker used
+Master,STATUS1 and STATUS disagree on renewal,2803,Flag only; STATUS used
