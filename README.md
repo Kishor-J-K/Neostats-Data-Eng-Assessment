@@ -10,7 +10,7 @@ Excel (4 sheets) → Databricks Free Edition volume → Python (pandas) notebook
 - `notebooks/01_ingestion.ipynb`: load, validate and profile
 - `notebooks/02_transformation.ipynb`: flag, clean, join and save
 - `output/`: RENEWAL_MASTER.csv, HIERARCHY_CLEAN.csv, data_quality_report.csv
-- `powerbi/`: Power BI report
+- `Dashboard/`: Power BI report
 
 ## How to Run
 1. In Databricks, create the volume `workspace.default.insurance`.
